@@ -1,8 +1,8 @@
 BITÁCORA OPERATIVA - CLASE 39
 Logs, Git e IA responsable
 
-Nombre:
-Fecha:
+Nombre:Angeluz Millan
+Fecha:10-06-2026
 Entorno: GitHub Codespaces
 
 1. ¿Qué es un log?
