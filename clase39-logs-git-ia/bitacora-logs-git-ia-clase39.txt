@@ -1,0 +1,45 @@
+BITÁCORA OPERATIVA - CLASE 39
+Logs, Git e IA responsable
+
+Nombre:
+Fecha:
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un log?
+   Respuesta: Un log es un registro de mensajes que genera una aplicación para informar lo que está sucediendo durante su ejecución.
+
+2. ¿Por qué un log ayuda a diagnosticar?
+   Respuesta: Porque permite identificar eventos, advertencias y errores, facilitando encontrar la causa de un problema y verificar el funcionamiento del sistema.
+
+3. ¿Qué diferencia hay entre INFO, WARN y ERROR?
+   Respuesta: INFO informa eventos normales del sistema, WARN muestra advertencias o situaciones que requieren atención, y ERROR indica que ocurrió un problema que debe revisarse.
+
+4. ¿Qué log observé en la práctica?
+   Respuesta: Observé mensajes INFO, WARN y ERROR generados mediante console.log, console.warn y console.error.
+
+5. ¿Qué significa el error observado?
+   Respuesta: Significa que faltan variables de entorno necesarias para la configuración, como TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID.
+
+6. ¿Qué información sensible no debo compartir en logs?
+   Respuesta: No debo compartir tokens, claves, contraseñas, identificadores de chat ni datos personales.
+
+7. ¿Qué comando de Git usé para revisar cambios?
+   Respuesta:  git status.
+
+8. ¿Qué mensaje de commit usé?
+   Respuesta: "Clase 39 logs git e IA responsable"
+
+9. ¿Qué consulta segura hice a IA?
+   Respuesta: Consulté qué significaban los mensajes INFO, WARN y ERROR sin compartir información sensible del proyecto.
+
+10. ¿Qué información oculté antes de consultar a IA?
+    Respuesta: Oculté los tokens, claves, variables de entorno y cualquier dato personal o confidencial.
+
+11. ¿Qué respondió la IA?
+    Respuesta: La IA explicó el significado de cada tipo de log y ayudó a interpretar los errores observados durante la práctica.
+
+12. ¿Cómo validé la respuesta?
+    Respuesta: Comparé la explicación con el código ejecutado y verifiqué que coincidiera con los mensajes mostrados en la consola.
+
+13. ¿Qué aprendí sobre trazabilidad?
+    Respuesta: Aprendí que la trazabilidad permite registrar y seguir los eventos y cambios realizados en un proyecto, facilitando el control, la revisión y la resolución de problemas de manera segura.
